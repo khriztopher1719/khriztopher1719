@@ -7,7 +7,6 @@ I'm a QA Engineer based in El Salvador, with professional experience in web and 
 ### LowVolts — Project Manager / Functional QA & Application Testing
 
 Promoted from IT Support Specialist to Project Manager. During my final two years at LowVolts, I regularly tested property management and access control applications across web, iPhone, iPad, and Android devices.
-
 - Clarified client requirements and tested tenant imports, personal information updates, account access, and notification settings.
 - Validated that mobile door unlock commands activated the correct physical doors.
 - Investigated access configuration, Bluetooth smart lock discovery issues, and functional differences between web and mobile workflows.
@@ -39,14 +38,20 @@ My independent ecommerce portfolio combines documented test cases, web automatio
 
 ## Training
 
-Completed the **120-hour Software QA Bootcamp at QAMakers**, covering test design, functional testing, defect reporting, Agile/Scrum, and Selenium/Java automation fundamentals.
+Completed the **120-hour Software QA Bootcamp at QAMakers**, combining theory and practical exercises in QA fundamentals, SDLC, requirements analysis, test planning, execution, and defect reporting.
 
-Ecommerce practice included user stories in Jira, test management with Xray and Zephyr, requirements-to-test traceability, and simulated sprint meetings to communicate bugs and requirement updates.
+- **Black-box test design:** equivalence partitioning, boundary value analysis, decision tables, state transitions, and use cases.
+- **Testing practice:** positive and negative scenarios, exploratory testing, checklist-based testing, static reviews, functional testing, integration testing, and user acceptance testing (UAT).
+- **Test management and traceability:** ecommerce user stories in Jira, test management with Xray and Zephyr, and links between requirements and test cases.
+- **Agile communication:** simulated Scrum meetings to share defects, testing progress, and requirement changes.
+- **Technical training:** Selenium with Java, API testing with Postman, SQL, and Git.
+
+These activities were bootcamp exercises; my independent Toolshop portfolio demonstrates the web, API, SQL, and CI work described above.
 
 ## Tools and technologies
 
 - **Portfolio:** Selenium WebDriver, Java, JUnit, Maven, Postman, SQL/MariaDB, Chrome DevTools, Microsoft Edge DevTools, Git, GitHub Actions, Docker, and Markdown.
-- **Bootcamp practice:** Jira, Xray, Zephyr, user stories, test case design, and traceability.
+- **Bootcamp practice:** black-box test design, exploratory and checklist-based testing, static reviews, functional and integration testing, UAT, Jira, Xray, Zephyr, user stories, and traceability.
 - **Professional testing:** web and mobile application validation, defect reproduction, visual evidence, prioritization, and retesting.
 
 ## Languages and opportunities
